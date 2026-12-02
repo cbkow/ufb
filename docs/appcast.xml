@@ -11,6 +11,24 @@
          installer package, so that every older UFB is led to 2.0.3 first. -->
     <!-- @@APPCAST_INSERT@@ -->
     <item>
+      <title>Version 2.0.10</title>
+      <sparkle:version>2.0.10</sparkle:version>
+      <sparkle:shortVersionString>2.0.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+  <li><b>Fixed: a crash on some video files.</b> A file whose video stream UFB has no decoder for (a camera's raw
+      clip, for one) could end UFB while its thumbnail or preview was being made.</li>
+</ul>
+      ]]></description>
+      <pubDate>Tue, 01 Dec 2026 21:34:14 -0500</pubDate>
+      <enclosure
+        url="https://github.com/cbkow/ufb/releases/download/v2.0.10/UFB-2.0.10-macOS.dmg"
+        sparkle:edSignature="gcrIXaPgY5QT6I5pJzV7aaU9uMsIdXhppB8VAIDdVP0Gd4zGUDTrjjamV0nyOSm8pxpaUjtliFTk33rHnaMcCA=="
+        length="28309668"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 2.0.9</title>
       <sparkle:version>2.0.9</sparkle:version>
       <sparkle:shortVersionString>2.0.9</sparkle:shortVersionString>
