@@ -1,0 +1,102 @@
+---
+# The site's home page. Everything shown on it is in this front matter; the frame is _layouts/landing.html and the
+# styling assets/landing/landing.css. A line of text may use Markdown bold and `code`.
+# The manual's first page is index.md, at /manual/.
+#
+# `version` is shown twice and is part of the macOS download's address: the feed script sets it at each release.
+layout: landing
+title: UFB
+head_title: "UFB: a file browser and project tracker for visual-effects and post-production teams"
+description: "UFB (Union File Browser) is a file browser and project tracker for visual-effects and post-production teams, on macOS and Windows."
+permalink: /
+nav_exclude: true
+search_exclude: true
+
+version: "2.0.10"
+logo: /images/ufb-logo.png
+logo_text: UFB
+favicon: /images/ufb-logo.png
+manual_url: /manual/
+
+hero:
+  title: "A file browser and project tracker for visual-effects and post-production teams."
+  sub: "Thumbnails, previews and file operations, with jobs, shots and tracking shared between workstations. On macOS and Windows."
+  fine: "Free and open source (GPL-3). macOS 13 or later on Apple Silicon · Windows 10 version 1809 or later · [Install notes](/install/)"
+  image: /images/landing/ufb2-job.jpg
+  width: 1920
+  height: 1080
+  alt: "A job in UFB: its shots with their tracking columns, and a shot's files beside them"
+
+download:
+  mac: "https://github.com/cbkow/ufb/releases/download/vVERSION/UFB-VERSION-macOS.dmg"
+  windows: "https://apps.microsoft.com/detail/9N71KC2RQ65R"
+  text: "Free software under the GPL-3. Updates come through the app on macOS and through the Microsoft Store on Windows, where it is listed as ufBrowser."
+  mac_requirements: "macOS 13 or later on Apple Silicon. A Mac with UFB 1.4 installed uses the installer package instead: see the install notes."
+  windows_requirements: "Windows 10 version 1809 or later, or Windows 11, x64. No driver is needed."
+
+formats: ["EXR", "PSD", "TIFF", "HEIC", "VIDEO", "SOUND", "IMAGE SEQUENCES", "PDF", "TEXT"]
+
+features:
+  - id: browse
+    label: "Browse"
+    title: "A file browser that works like one"
+    text: "Thumbnails, list and grid, a second pane and optional tabs."
+    points:
+      - "**Drag and drop**, and the system's own Trash"
+      - "**Undo and Redo** for what it does to your files"
+      - "**Archives and MP4 copies** in the background: extract, compress and transcode in a tasks panel"
+    link: /browse/
+    link_text: "Browsing in the manual"
+    image: /images/landing/ufb2-browser.jpg
+    width: 1920
+    height: 1080
+    alt: "The browser, with a folder of pictures as thumbnails"
+
+  - id: preview
+    label: "Preview"
+    title: "Preview with Space"
+    text: "Stills, video, sound, image sequences, text, PDF and web pages."
+    points:
+      - "**EXR with its layers**, PSD, TIFF, HEIC and the usual formats"
+      - "**An image sequence is one entry**: it previews, renames, copies and transcodes as a whole"
+    link: /browse/
+    link_text: "Preview in the manual"
+    image: /images/landing/ufb2-preview.jpg
+    width: 1920
+    height: 1080
+    alt: "The preview of a video"
+
+  - id: jobs
+    label: "Jobs"
+    title: "Jobs and tracking"
+    text: "A job is made from a project type: sections, shots and the files each shot starts with."
+    points:
+      - "**Columns per section**, a tracker across every job, and a board"
+      - "**Shared between workstations** on the LAN, merged cell by cell"
+      - "**Project types of your own**: a studio can write them"
+    link: /projects/
+    link_text: "Jobs and tracking in the manual"
+    image: /images/landing/ufb2-tracker.jpg
+    width: 1920
+    height: 1080
+    alt: "All Tracked: the tracked shots of every job in one list"
+
+more:
+  label: "More"
+  title: "Other features"
+  cards:
+    - title: "Saved shares"
+      text: "The network shares you use, kept in the sidebar."
+    - title: "Path mappings"
+      text: "The same paths on both systems, mapped between Windows and macOS."
+    - title: "Links"
+      text: "Links that open at the same file on either system."
+    - title: "The tray"
+      text: "UFB can start in the tray when you sign in."
+
+footer:
+  - { text: "Manual", url: /manual/ }
+  - { text: "Install", url: /install/ }
+  - { text: "Privacy", url: /privacy/ }
+  - { text: "GitHub", url: "https://github.com/cbkow/ufb" }
+---
