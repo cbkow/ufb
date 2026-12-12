@@ -12,7 +12,7 @@ A file browser and project tracker for visual-effects and post-production teams,
 
 ## What it does
 
-- **A file browser that works like one** — thumbnails, list and grid, a second pane, optional tabs, drag and drop, the system's own Trash, and Undo / Redo for what it does to your files.
+- **File browsing** — thumbnails, list and grid, a second pane, optional tabs, drag and drop, the system's own Trash, and Undo / Redo for what it does to your files.
 - **Preview with Space** — stills (EXR with its layers, PSD, TIFF, HEIC and the usual ones), video, sound, image sequences, text, PDF and web pages.
 - **Image sequences as one entry** — a sequence previews, renames, copies and transcodes as a whole.
 - **Jobs from a project type** — sections, shots and the files each shot starts with. A studio can write [its own project types](types.md).
