@@ -11,6 +11,45 @@
          installer package, so that every older UFB is led to 2.0.3 first. -->
     <!-- @@APPCAST_INSERT@@ -->
     <item>
+      <title>Version 2.1.0</title>
+      <sparkle:version>2.1.0</sparkle:version>
+      <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+  <li><b>Copies and moves that take a long time.</b> A file that cannot be copied no longer stops the copy or takes
+      back what was already copied: the rest goes on, and at the end a list names what failed and why, with
+      <b>Try Again</b>. <b>Stop</b> keeps every file that is whole. Names that are taken are asked about before
+      the copy starts, not hours into it, and UFB asks first when the destination looks too small.</li>
+  <li><b>Progress.</b> The status bar and the tasks panel show the file in hand, how many of how many, the speed and
+      the time left. The panel opens by itself while something runs and closes when it is done. The machine does not
+      go to sleep during a task.</li>
+  <li><b>Rename, New Folder and Trash no longer wait</b> for a long copy to finish. A second long copy still waits
+      for the first.</li>
+  <li><b>Undo</b> of a large copy or move shows its progress and can be stopped; what it has not taken back stays
+      in the Undo list. Undo takes the entry the menu named when it was pressed, also while a copy runs.</li>
+  <li><b>A window comes back as it was:</b> its tabs, each one's folders or job, one pane or two.</li>
+  <li><b>The look.</b> The sidebar, the toolbar and the status bar are lighter than the panes; tabs and a job's
+      sections are chips; what is chosen in a pane is the darker blue. A job's row in the sidebar has a button that
+      opens the job view.</li>
+  <li><b>Fixed:</b> a double click into a folder could select a row there, and on Windows start a drag;
+      a rename that changed only the case of letters could replace another file on a case-sensitive volume;
+      <b>Replace</b> removed the old file before the new one was whole; a paste during a running operation was
+      dropped, and a cut could be lost; a selection of more than 10,000 entries was cut short after a refresh;
+      files locked in the Finder and names near 255 characters could not be copied.</li>
+  <li><b>Windows:</b> copy and move work on paths longer than 260 characters; Move to Trash asks first where the
+      Recycle Bin would not take the item (a removable drive, a bin that is switched off, an item larger than the
+      bin); large files are copied without filling the system's cache; a copied folder keeps its date.</li>
+</ul>
+      ]]></description>
+      <pubDate>Mon, 14 Dec 2026 09:58:33 -0500</pubDate>
+      <enclosure
+        url="https://github.com/cbkow/ufb/releases/download/v2.1.0/UFB-2.1.0-macOS.dmg"
+        sparkle:edSignature="3Yi8s5UTtmCSCB85BrpUxKDBpYw+ZMKd68Mmji8mX3kCM0iIggvJRsAdDj15e5mDBWEYiYmHiMCTAV3XiUx4BA=="
+        length="28372593"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 2.0.10</title>
       <sparkle:version>2.0.10</sparkle:version>
       <sparkle:shortVersionString>2.0.10</sparkle:shortVersionString>

@@ -13,7 +13,7 @@ nav_order: 3
 - **The sidebar**: Favorites, Shares, Jobs, All Tracked, Places (the system's folders and drives) and Sync. Add a favourite from a folder's menu (**Add to Favorites**) or by dropping a folder on the Favorites heading; dropping on a favourite itself copies or moves into it.
 - **List or grid**, with a size slider for the tiles. A folder remembers how it was shown once you change its view.
 - **Two panes** side by side, each with its own history. A browser view opens with both; **View → Show Second Pane** (or the toolbar's right-hand button) closes and opens the second, and **Settings → General → Show a second pane** says how a view starts.
-- **Tabs** are there when you ask for them: Ctrl+T (Cmd+T on macOS) opens one, Ctrl+W closes it, and a window with one tab shows no tab strip. Any folder's menu has **Open in New Tab** and **Open in New Window**.
+- **Tabs** are there when you ask for them: Ctrl+T (Cmd+T on macOS) opens one, Ctrl+W closes it, and a window with one tab shows no tab strip. Any folder's menu has **Open in New Tab** and **Open in New Window**. A window comes back as it was left: its tabs, each one's folders or job, one pane or two.
 - **The path bar** takes a typed or pasted path, a `ufb:` link, or a path written for the other system.
 
 ## Preview
@@ -38,7 +38,9 @@ The band under the playbar's line shows what is in memory: the frames kept ahead
 
 ## File operations
 
-New folder, rename, duplicate, copy, move, Trash — by menu, by key and by drag and drop, between panes, tabs, windows and other applications. A name that is taken is asked about (**Keep Both** among the answers).
+New folder, rename, duplicate, copy, move, Trash — by menu, by key and by drag and drop, between panes, tabs, windows and other applications. A name that is taken is asked about (**Keep Both** among the answers) before the copy starts, and UFB asks first when the destination looks too small.
+
+- **A file that cannot be copied** does not stop the rest. At the end a list names what failed and why, with **Try Again**. **Stop** keeps every file that is whole; Undo takes the copy back.
 
 - **Undo and Redo** (Edit menu; Redo is Shift+Cmd+Z on macOS, Ctrl+Y on Windows) cover what UFB did: a rename is renamed back, a copy goes to the Trash, a trashed file comes back.
 - **Rename with several chosen** asks for *Find* and *Replace with*, shows what it would make, and renames all of them or none — in one step of Undo. A sequence is renamed as a whole this way.
@@ -55,7 +57,7 @@ Press the other mouse button on the empty part of a folder:
 
 ## Tasks
 
-Everything that takes time — copies, moves, archives, transcodes — is listed in the tasks panel, opened from the status bar. A row shows how far it is and can be stopped. File operations run one at a time; archives and transcodes have a lane of their own.
+Everything that takes time — copies, moves, archives, transcodes, a large Undo — is listed in the tasks panel. It opens by itself while something runs and closes when it is done; a click on the status bar opens and closes it by hand. A row shows the file in hand, how many of how many, the speed and the time left, and can be stopped. Long copies and moves run one after another; rename, New Folder and Trash do not wait for them; archives and transcodes have a lane of their own. The machine does not go to sleep while a task runs.
 
 ![Tasks](/images/ufb2-tasks.png)
 
