@@ -11,6 +11,25 @@
          installer package, so that every older UFB is led to 2.0.3 first. -->
     <!-- @@APPCAST_INSERT@@ -->
     <item>
+      <title>Version 2.1.1</title>
+      <sparkle:version>2.1.1</sparkle:version>
+      <sparkle:shortVersionString>2.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+  <li><b>Wide-gamut video in the preview.</b> Colors outside Rec.709 now reach the display. P3 and Rec.2020 video was
+      held inside Rec.709 before, so it looked less saturated than it is on a wide-gamut screen. Rec.709 video and
+      thumbnails look the same as before.</li>
+</ul>
+      ]]></description>
+      <pubDate>Wed, 16 Dec 2026 10:02:45 -0500</pubDate>
+      <enclosure
+        url="https://github.com/cbkow/ufb/releases/download/v2.1.1/UFB-2.1.1-macOS.dmg"
+        sparkle:edSignature="/gGVdXENDld3VFw5cEjGgCk89oMKPMxHCrdalhFGkA6fMZgxPzaWNmf0SJQSm/vICXmsmxOuGnsIYfmTJgA4DQ=="
+        length="28375178"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 2.1.0</title>
       <sparkle:version>2.1.0</sparkle:version>
       <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
