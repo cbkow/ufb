@@ -12,8 +12,8 @@ nav_order: 3
 
 - **The sidebar**: Favorites, Shares, Jobs, All Tracked, Places (the system's folders and drives) and Sync. Add a favourite from a folder's menu (**Add to Favorites**) or by dropping a folder on the Favorites heading; dropping on a favourite itself copies or moves into it.
 - **List or grid**, with a size slider for the tiles. A folder remembers how it was shown once you change its view.
-- **Two panes** side by side, each with its own history. A browser view opens with both; **View → Show Second Pane** (or the toolbar's right-hand button) closes and opens the second, and **Settings → General → Show a second pane** says how a view starts.
-- **Tabs** are there when you ask for them: Ctrl+T (Cmd+T on macOS) opens one, Ctrl+W closes it, and a window with one tab shows no tab strip. Any folder's menu has **Open in New Tab** and **Open in New Window**. A window comes back as it was left: its tabs, each one's folders or job, one pane or two.
+- **Two panes** side by side, each with its own history. A browser view opens with both; **View → Show Second Pane** (or the toolbar's right-hand button) closes and opens the second, and **Settings → General → Show a second pane** says how a view starts. The second pane opens on the folder you last had in a second pane, or on Home; one you close and open again in the same tab is where you left it, unless the first pane has gone to that folder.
+- **Tabs** are there when you ask for them: Ctrl+T (Cmd+T on macOS) opens one, Ctrl+W closes it, and a window with one tab shows no tab strip. Any folder's menu has **Open in New Tab** and **Open in New Window**; both open one pane. A window comes back as it was left: its tabs, each one's folders or job, one pane or two.
 - **The path bar** takes a typed or pasted path, a `ufb:` link, or a path written for the other system.
 
 ## Preview

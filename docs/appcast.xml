@@ -11,6 +11,31 @@
          installer package, so that every older UFB is led to 2.0.3 first. -->
     <!-- @@APPCAST_INSERT@@ -->
     <item>
+      <title>Version 2.1.2</title>
+      <sparkle:version>2.1.2</sparkle:version>
+      <sparkle:shortVersionString>2.1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+  <li><b>Links open in a tab of their own.</b> A <code>ufb:</code> link, or a folder another application hands to UFB,
+      opens in a new tab with one pane. It used to replace the folder in view, or open two panes on the same folder.
+      When a tab already shows the folder, that tab comes forward. A link to a file selects the file.</li>
+  <li><b>The second pane</b> starts on the folder you last had in a second pane, or on Home, and no longer on the folder
+      beside it. Open in New Tab, Open in New Window and a click with Cmd (Ctrl on Windows) open one pane; New Tab and
+      New Window follow the setting.</li>
+  <li><b>The look.</b> The sidebar's sections are the same dark grey as the strip behind the tabs.</li>
+  <li>Fixed: starting UFB with a link lost the tabs of the last window. They come back, and the link opens after them.</li>
+  <li>Fixed: a link pressed while Settings or a question was open in UFB did nothing. It opens once that is closed.</li>
+</ul>
+      ]]></description>
+      <pubDate>Wed, 16 Dec 2026 10:52:10 -0500</pubDate>
+      <enclosure
+        url="https://github.com/cbkow/ufb/releases/download/v2.1.2/UFB-2.1.2-macOS.dmg"
+        sparkle:edSignature="ktf9eJZDgBOM7BM8Fguz1g+tMCfRyg3mnIKwqMGtf8iJ+yVJb0gYDkMQauUVWbQDyl+hipadJLB14qrpyRQHCQ=="
+        length="28382605"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 2.1.1</title>
       <sparkle:version>2.1.1</sparkle:version>
       <sparkle:shortVersionString>2.1.1</sparkle:shortVersionString>

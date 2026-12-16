@@ -72,4 +72,4 @@ Closing the last window leaves UFB running in the tray (the menu bar on macOS), 
 
 ## Links
 
-`ufb:` links open a file or folder in UFB; `union:` links show it in Explorer or Finder. Copy either from any file's menu; both are written so that a colleague on the other system lands on the same file.
+`ufb:` links open a file or folder in UFB; `union:` links show it in Explorer or Finder. A `ufb:` link opens in a new tab, or in the tab that already shows its folder; a link to a file selects the file. Copy either from any file's menu; both are written so that a colleague on the other system lands on the same file.
